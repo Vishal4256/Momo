@@ -1,3 +1,3 @@
 # Devops test project
-Author: vishal kumar
+Author: Vishal Kumar
 status: completed README.md
